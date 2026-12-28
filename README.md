@@ -8,7 +8,7 @@
 [![Email](https://img.shields.io/badge/Email-shahinshack197%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shahinshack197@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-shahinsha197-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shahinsha197)
 
-**Open to cybersecurity internship opportunities from February 2027**
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=00FF9C&center=true&vCenter=true&width=650&lines=Cybersecurity+Student;Python+Security+Tool+Developer;Aspiring+SOC+Analyst;Building+tools+that+find+flaws+first)](https://github.com/shahinsha197)
 
 </div>
 

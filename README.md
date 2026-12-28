@@ -53,7 +53,7 @@ I'm **Shahinsha CK**, a cybersecurity enthusiast focused on building practical, 
 
 | Project | What it does | Focus |
 |---|---|---|
-| [**R.O.B.I.N**](https://github.com/shahinsha197/R.O.B.I.N) | A Python-based security assistant / tooling project bringing reconnaissance and defensive checks together in one place. | Security automation |
+| [**R.O.B.I.N**](https://github.com/shahinsha197/R.O.B.I.N) | A personal AI voice assistant built with React, n8n, Whisper and ElevenLabs, designed with security in mind. | AI automation |
 | [**Phishing-URL-Detector**](https://github.com/shahinsha197/Phishing-URL-Detector) | Analyses URLs for suspicious patterns and indicators commonly associated with phishing sites. | Phishing detection |
 | [**Vuln-scanner**](https://github.com/shahinsha197/Vuln-scanner) | Scans targets for common vulnerabilities and misconfigurations to support vulnerability assessment. | Vulnerability assessment |
 | [**Port-Scanner**](https://github.com/shahinsha197/Port-Scanner) | A fast Python port scanner for discovering open ports and exposed services on a host. | Network reconnaissance |

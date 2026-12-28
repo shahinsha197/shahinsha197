@@ -68,11 +68,12 @@ I'm **Shahinsha CK**, a cybersecurity enthusiast focused on building practical, 
 
 <div align="center">
 
-![Shahinsha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=shahinsha197&show_icons=true&theme=tokyonight&hide_border=true)
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shahinsha197&theme=tokyonight" alt="Shahinsha's GitHub Stats" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shahinsha197&theme=tokyonight" alt="Top Languages" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shahinsha197&layout=compact&theme=tokyonight&hide_border=true)
+<br />
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=shahinsha197&theme=tokyonight&hide_border=true)
+<img src="https://streak-stats.demolab.com/?user=shahinsha197&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 

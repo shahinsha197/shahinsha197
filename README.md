@@ -22,7 +22,7 @@ I'm **Shahinsha CK**, a cybersecurity enthusiast focused on building practical, 
 - 🐍 I build security tools in **Python**, from port and vulnerability scanners to hash utilities and API security checks
 - 🧪 Comfortable working in **Kali Linux** and analysing traffic and targets with industry-standard tools
 - 📚 Currently strengthening my skills in **SOC operations, threat detection and secure coding**
-- 🎯 Looking for a **cybersecurity internship from February 2027** where I can contribute, learn from experienced practitioners and grow into a security analyst
+- 🎯 Working towards a career in **SOC / VAPT**, learning by building, breaking (in labs) and defending
 - 🤝 Open to collaborating on open-source security tools and learning projects
 
 > Learn by building. Test responsibly. Defend with evidence.
@@ -79,12 +79,15 @@ I'm **Shahinsha CK**, a cybersecurity enthusiast focused on building practical, 
 
 ---
 
-## 🎓 What I'm Looking For
+## 🎯 Current Focus
 
-- **Role:** Cybersecurity internship (SOC, security analysis, vulnerability assessment or security tooling)
-- **Availability:** **February 2027**
-- **Strengths I bring:** Python tooling, Linux/Kali workflow, network scanning, traffic analysis and a builder's mindset
-- **What I want to learn:** Real-world detection and response, incident handling, and professional security operations
+- 🥷 **Learning offensive security** — how attacks actually work, from reconnaissance and enumeration to exploitation and post-exploitation, practised in labs
+- 🚩 **CTFs** — sharpening problem-solving under pressure across web, network, cryptography and forensics challenges
+- 🐍 **Building Python tools** — scanners, detectors and automation that turn security concepts into working code
+- 🤖 **AI automation** — wiring LLMs and workflows into assistants and security tooling, like [R.O.B.I.N](https://github.com/shahinsha197/R.O.B.I.N)
+- 🛡️ **Goal: SOC / VAPT** — combining an attacker's mindset with a defender's discipline to find flaws first and help fix them properly
+
+> Currently: learning offensive security, playing CTFs, and building tools that find flaws first.
 
 ---
 

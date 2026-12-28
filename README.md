@@ -5,6 +5,7 @@
 ### Cybersecurity Enthusiast | Python Security Tool Developer | Aspiring SOC / Security Analyst
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahinsha-ck-841923280)
+[![Instagram](https://img.shields.io/badge/Instagram-%40_shahinsha_1029-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_shahinsha_1029)
 [![Email](https://img.shields.io/badge/Email-shahinshack197%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shahinshack197@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-shahinsha197-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shahinsha197)
 
@@ -31,21 +32,40 @@ I'm **Shahinsha CK**, a cybersecurity enthusiast focused on building practical, 
 
 ## 🧰 Tech Stack
 
-### Languages & Databases
+**Languages & Databases**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-### Operating Systems & Tools
+**Tools & Platforms**
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=nmap&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=flat-square&logo=nmap&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![OpenVAS](https://img.shields.io/badge/OpenVAS-4B8BBE?style=flat-square)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+**Security**
+
+![Networking](https://img.shields.io/badge/Networking-1F6FEB?style=flat-square)
+![Ethical Hacking](https://img.shields.io/badge/Ethical_Hacking-238636?style=flat-square)
+![Cryptography](https://img.shields.io/badge/Cryptography-8957E5?style=flat-square)
+![Web Security](https://img.shields.io/badge/Web_Security-DA3633?style=flat-square)
+
+**AI & Automation**
+
+![API Integration](https://img.shields.io/badge/API_Integration-0A7EA4?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 
 ---
 

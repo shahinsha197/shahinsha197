@@ -4,7 +4,7 @@
 
 ### Cybersecurity Enthusiast | Python Security Tool Developer | Aspiring SOC / Security Analyst
 
-<a href="https://www.linkedin.com/in/shahinsha-ck-841923280"><img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="" /> <img src="https://img.shields.io/badge/-shahinsha--ck--841923280-0A66C2?style=flat-square" alt="shahinsha-ck-841923280" /></a>
+[![shahinsha-ck-841923280](https://img.shields.io/badge/-shahinsha--ck--841923280-0A66C2?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nd2hpdGUnPjxwYXRoIGQ9J00yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzelYnLz48L3N2Zz4=&logoWidth=14)](https://www.linkedin.com/in/shahinsha-ck-841923280)
 [![_shahinsha_1029](https://img.shields.io/badge/-__shahinsha__1029-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/_shahinsha_1029)
 [![shahinshack197](https://img.shields.io/badge/-shahinshack197-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shahinshack197@gmail.com)
 [![shahinsha197](https://img.shields.io/badge/-shahinsha197-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shahinsha197)
@@ -59,6 +59,7 @@ I'm **Shahinsha CK**, a cybersecurity enthusiast focused on building practical, 
 ![Networking](https://img.shields.io/badge/Networking-1F6FEB?style=flat-square)
 ![Ethical Hacking](https://img.shields.io/badge/Ethical_Hacking-238636?style=flat-square)
 ![Cryptography](https://img.shields.io/badge/Cryptography-8957E5?style=flat-square)
+![Steganography](https://img.shields.io/badge/Steganography-6E40C9?style=flat-square)
 ![Web Security](https://img.shields.io/badge/Web_Security-DA3633?style=flat-square)
 
 **AI & Automation**
@@ -113,17 +114,13 @@ I'm **Shahinsha CK**, a cybersecurity enthusiast focused on building practical, 
 
 ## 📫 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahinsha-ck-841923280)
-[![Instagram](https://img.shields.io/badge/Instagram-%40_shahinsha_1029-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_shahinsha_1029)
-[![Email](https://img.shields.io/badge/Email-shahinshack197%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shahinshack197@gmail.com)
-
-- 💼 **LinkedIn:** [linkedin.com/in/shahinsha-ck-841923280](https://www.linkedin.com/in/shahinsha-ck-841923280)
-- 📸 **Instagram:** [@_shahinsha_1029](https://www.instagram.com/_shahinsha_1029)
-- ✉️ **Email:** [shahinshack197@gmail.com](mailto:shahinshack197@gmail.com)
-- 🐙 **GitHub:** [github.com/shahinsha197](https://github.com/shahinsha197)
-
 <div align="center">
 
-*Thanks for visiting — feel free to explore my repositories, open an issue, or connect on LinkedIn.*
+[![shahinsha-ck-841923280](https://img.shields.io/badge/-shahinsha--ck--841923280-0A66C2?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nd2hpdGUnPjxwYXRoIGQ9J00yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzelYnLz48L3N2Zz4=&logoWidth=14)](https://www.linkedin.com/in/shahinsha-ck-841923280)
+[![_shahinsha_1029](https://img.shields.io/badge/-__shahinsha__1029-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/_shahinsha_1029)
+[![shahinshack197](https://img.shields.io/badge/-shahinshack197-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shahinshack197@gmail.com)
+[![shahinsha197](https://img.shields.io/badge/-shahinsha197-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shahinsha197)
+
+*Thanks for visiting — feel free to explore my repositories or connect with me.*
 
 </div>

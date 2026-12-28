@@ -4,10 +4,7 @@
 
 ### Cybersecurity Enthusiast | Python Security Tool Developer | Aspiring SOC / Security Analyst
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahinsha-ck-841923280)
-[![Instagram](https://img.shields.io/badge/Instagram-%40_shahinsha_1029-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_shahinsha_1029)
-[![Email](https://img.shields.io/badge/Email-shahinshack197%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shahinshack197@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-shahinsha197-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shahinsha197)
+<a href="https://www.linkedin.com/in/shahinsha-ck-841923280"><img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://www.instagram.com/_shahinsha_1029"><img height="32" src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" /></a>&nbsp;&nbsp;<a href="mailto:shahinshack197@gmail.com"><img height="32" src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" /></a>&nbsp;&nbsp;<a href="https://github.com/shahinsha197"><img height="32" src="https://cdn.simpleicons.org/github/8b949e" alt="GitHub" /></a>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=00FF9C&center=true&vCenter=true&width=650&lines=Cybersecurity+Student;Python+Security+Tool+Developer;Aspiring+SOC+Analyst;Building+tools+that+find+flaws+first)](https://github.com/shahinsha197)
 

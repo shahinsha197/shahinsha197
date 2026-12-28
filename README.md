@@ -93,7 +93,12 @@ I'm **Shahinsha CK**, a cybersecurity enthusiast focused on building practical, 
 
 ## 📫 Connect With Me
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahinsha-ck-841923280)
+[![Instagram](https://img.shields.io/badge/Instagram-%40_shahinsha_1029-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_shahinsha_1029)
+[![Email](https://img.shields.io/badge/Email-shahinshack197%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shahinshack197@gmail.com)
+
 - 💼 **LinkedIn:** [linkedin.com/in/shahinsha-ck-841923280](https://www.linkedin.com/in/shahinsha-ck-841923280)
+- 📸 **Instagram:** [@_shahinsha_1029](https://www.instagram.com/_shahinsha_1029)
 - ✉️ **Email:** [shahinshack197@gmail.com](mailto:shahinshack197@gmail.com)
 - 🐙 **GitHub:** [github.com/shahinsha197](https://github.com/shahinsha197)
 

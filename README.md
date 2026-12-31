@@ -124,3 +124,8 @@ I'm **Shahinsha CK**, a cybersecurity enthusiast focused on building practical, 
 *Thanks for visiting — feel free to explore my repositories or connect with me.*
 
 </div>
+
+
+## Responsible Use
+
+Security tools should only be used on systems you own or have explicit written permission to test. The projects shared here are for learning, authorised research, and defence — please use them ethically and respect the law and other people's privacy.

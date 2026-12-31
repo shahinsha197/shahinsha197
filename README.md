@@ -129,3 +129,11 @@ I'm **Shahinsha CK**, a cybersecurity enthusiast focused on building practical, 
 ## Responsible Use
 
 Security tools should only be used on systems you own or have explicit written permission to test. The projects shared here are for learning, authorised research, and defence — please use them ethically and respect the law and other people's privacy.
+
+
+## Learning Roadmap
+
+- [ ] Deepen SOC operations and log analysis skills
+- [ ] Practise threat detection with hands-on lab scenarios
+- [ ] Strengthen secure coding habits in Python
+- [ ] Document every security tool with clear, responsible-use guidance
